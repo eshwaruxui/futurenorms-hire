@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FutureNorms | Recruitment Consultancy in Chennai</title>
+<meta name="claude:search" content="Landing page for FutureNorms, a Chennai recruitment consultancy for mid-senior and leadership hiring across India. Employers read the process and terms, then send a hiring requirement through a short form that opens WhatsApp or email. Royal purple and gold design. Similar to an executive search agency enquiry page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#5B2D8E;--purple-d:#3F1D66;--gold:#D4A017;--bg:#FFFFFF;--soft:#F5F0FA;--text:#2A1F36;--muted:#5E5470;--line:#DDD2EA;--on-purple:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1B1228;--soft:#26193A;--text:#F1EAF8;--muted:#BBAED0;--line:#41305C}}
+:root[data-theme="dark"]{--bg:#1B1228;--soft:#26193A;--text:#F1EAF8;--muted:#BBAED0;--line:#41305C}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{background:var(--purple);color:var(--on-purple);padding:28px 0 56px}
+.brand{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px;font-family:Fraunces,serif;font-weight:700;font-size:21px}
+.brand .n{color:var(--gold)}
+.brand .lg{display:flex;align-items:center;gap:12px}
+.brand img{height:58px;width:auto;border-radius:6px;display:block}
+.brand a{font:600 15px "Source Sans 3",sans-serif;color:var(--on-purple);text-decoration:none;border-bottom:1px solid var(--gold)}
+.hero h1{font-size:clamp(32px,6.2vw,56px);max-width:15em;font-weight:700}
+.hero p{max-width:36em;font-size:19px;color:#EADDF7}
+.btn{display:inline-block;background:var(--gold);color:#2A1A00;font:600 17px "Source Sans 3",sans-serif;padding:14px 26px;border-radius:6px;border:0;cursor:pointer;text-decoration:none}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--on-purple);border:1.5px solid #CDB8E6;margin-left:10px}
+.cta-row{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.cta-row .btn.ghost{margin-left:0}
+.proof{background:var(--purple-d);color:var(--on-purple)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:20px;padding-bottom:20px}
+.proof b{display:block;font:700 26px Fraunces,serif;color:var(--gold)}
+.proof small{font-size:14px;color:#D9C8EC}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2{font-size:clamp(26px,4.4vw,36px)}
+.lead{color:var(--muted);max-width:38em}
+.steps{list-style:none;counter-reset:s;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.steps li{counter-increment:s;border-top:3px solid var(--gold);padding-top:12px}
+.steps li::before{content:counter(s);font:700 22px Fraunces,serif;color:var(--purple)}
+:root[data-theme="dark"] .steps li::before{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .steps li::before{color:var(--gold)}}
+.steps h3{font-size:19px;margin:.2em 0}
+.steps p{margin:0;color:var(--muted);font-size:16px}
+.terms{display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px;margin-top:22px}
+.terms div{padding:14px 0;border-bottom:1px solid var(--line)}
+.terms b{display:block}
+.terms span{color:var(--muted);font-size:16px}
+.sectors{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:22px 0 0}
+.sectors li{border:1.5px solid var(--purple);border-radius:999px;padding:6px 16px;font-size:16px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sectors li{border-color:var(--gold)}}
+.formbox{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+form{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:22px}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:4px}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--text)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.note{font-size:14px;color:var(--muted);margin:0}
+.err{color:#B3261E;font-size:15px;min-height:1.2em;margin:0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .err{color:#FF9A92}}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:.6em 0 0;color:var(--muted)}
+footer{background:var(--purple-d);color:#D9C8EC;padding:30px 0;font-size:15px}
+footer a{color:var(--gold)}
+@media (max-width:760px){.proof .wrap{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.terms{grid-template-columns:1fr}.formbox{grid-template-columns:1fr}.two{grid-template-columns:1fr}.brand{margin-bottom:30px}}
+@media (max-width:420px){.steps{grid-template-columns:1fr}}
+
+.ic{width:1.15em;height:1.15em;flex:none}
+.btn{display:inline-flex;align-items:center;gap:8px}
+.btn.wa{background:#128C7E;color:#fff}
+.btn.call{background:transparent;color:inherit;border:1.5px solid currentColor}
+.hero .btn.call{color:#fff;border-color:#CDB8E6}
+.brand .hcall{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--gold);color:#2A1A00;padding:9px 14px;border-radius:6px}
+.strip{background:var(--purple);color:#fff;padding:28px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.strip p{margin:0;font:600 21px/1.3 Fraunces,serif;max-width:20em}
+.sbtn{display:flex;flex-wrap:wrap;gap:10px}
+.strip .btn.call{color:#fff;border-color:#CDB8E6}
+.direct{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.direct .btn.call{color:var(--text);border-color:var(--purple)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .direct .btn.call{color:var(--text);border-color:var(--gold)}}
+.bar{display:none}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#128C7E;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:20}
+.fab .ic{width:30px;height:30px}
+@media (max-width:760px){
+.fab{display:none}
+.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--purple-d);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));gap:10px}
+.bar a{flex:1;justify-content:center;padding:12px 8px;font-size:16px}
+.bar .btn.call{color:#fff;border-color:#CDB8E6}
+body{padding-bottom:76px}
+.brand .hcall span{display:none}
+.strip p{font-size:19px}
+.sbtn .btn{flex:1 1 100%;justify-content:center}
+.cta-row .btn{flex:1 1 100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><div class="lg"><img src="data:image/png;base64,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" alt="FutureNorms logo" width="48" height="58"><div>Future<span class="n">Norms</span></div></div><a class="hcall" href="tel:+917667618449"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg><span>76676 18449</span></a></div>
+    <h1>Curated shortlists for mid-senior and leadership roles. Chennai-rooted, India-wide.</h1>
+    <p>Tell us the role. You get a shortlist of assessed profiles within 48 hours of a complete mandate, not a pile of CVs.</p>
+    <div class="cta-row">
+      <a class="btn" href="#enquire">Request a hiring consultation</a>
+      <a class="btn wa " href="https://wa.me/917667618449?text=Hi%20FutureNorms%2C%20I%20want%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a class="btn call " href="tel:+917667618449"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>Call 76676 18449</a>
+    </div>
+  </div>
+</header>
+
+<div class="proof"><div class="wrap">
+  <div><b>48 hours</b><small>to first shortlist</small></div>
+  <div><b>13+ years</b><small>in recruitment</small></div>
+  <div><b>300+</b><small>placements made</small></div>
+  <div><b>90 days</b><small>free replacement</small></div>
+</div></div>
+
+<section>
+  <div class="wrap">
+    <h2>How a mandate works</h2>
+    <p class="lead">One accountable consultant from first call to joining day.</p>
+    <ol class="steps">
+      <li><h3>Intake call</h3><p>30 minutes to understand the role, budget and the team it sits in.</p></li>
+      <li><h3>Talent mapping</h3><p>We map the market and approach candidates with their consent.</p></li>
+      <li><h3>Curated shortlist</h3><p>3–5 screened profiles within 48 hours of a complete mandate.</p></li>
+      <li><h3>Interview to joining</h3><p>We coordinate interviews, support the offer and check in after joining.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap"><p>Ready to brief us on a role?</p><div class="sbtn"><a class="btn" href="#enquire">Request a consultation</a><a class="btn wa " href="https://wa.me/917667618449?text=Hi%20FutureNorms%2C%20I%20want%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a class="btn call " href="tel:+917667618449"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>Call 76676 18449</a></div></div></div>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Simple, low-risk terms</h2>
+    <div class="terms">
+      <div><b>7.33% flat fee</b><span>One clear percentage. No hidden charges.</span></div>
+      <div><b>Invoice on joining</b><span>You pay only after the candidate joins.</span></div>
+      <div><b>No advance</b><span>Nothing to pay to start a mandate.</span></div>
+      <div><b>90-day replacement</b><span>If the hire leaves within 90 days, we replace the profile at no extra fee.</span></div>
+      <div><b>Dedicated coordinator</b><span>One named person owns your mandate.</span></div>
+      <div><b>No candidate fees</b><span>Candidates are never charged.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap"><p>No advance. Pay only when your hire joins.</p><div class="sbtn"><a class="btn" href="#enquire">Request a consultation</a><a class="btn wa " href="https://wa.me/917667618449?text=Hi%20FutureNorms%2C%20I%20want%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a class="btn call " href="tel:+917667618449"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>Call 76676 18449</a></div></div></div>
+
+<section>
+  <div class="wrap">
+    <h2>Where we hire</h2>
+    <p class="lead">Mid-senior to CXO roles across India.</p>
+    <ul class="sectors">
+      <li>IT and GCC</li><li>BFSI</li><li>Engineering</li><li>Manufacturing</li><li>Auto OEM</li><li>EdTech</li><li>Real estate</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="enquire">
+  <div class="wrap formbox">
+    <div>
+      <h2>Tell us what you need to hire</h2>
+      <p class="lead">Share the basics. We reply the same business day to set up your intake call.</p>
+      <p class="note">This form is for employers. Looking for a job? Please do not use it. We hire only against client mandates.</p>
+      <p class="lead" style="margin-top:22px">Prefer to talk now?</p>
+      <div class="direct"><a class="btn wa " href="https://wa.me/917667618449?text=Hi%20FutureNorms%2C%20I%20want%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a class="btn call " href="tel:+917667618449"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>Call 76676 18449</a></div>
+    </div>
+    <form id="f" novalidate>
+      <div class="two">
+        <div><label for="company">Company</label><input id="company" autocomplete="organization" required></div>
+        <div><label for="name">Your name</label><input id="name" autocomplete="name" required></div>
+      </div>
+      <div class="two">
+        <div><label for="email">Work email</label><input id="email" type="email" autocomplete="email" required></div>
+        <div><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel" required></div>
+      </div>
+      <div class="two">
+        <div><label for="role">Role to hire</label><input id="role" required></div>
+        <div><label for="loc">Location</label><input id="loc" placeholder="e.g. Chennai"></div>
+      </div>
+      <div class="two">
+        <div><label for="count">Number of hires</label><input id="count" type="number" min="1" value="1"></div>
+        <div><label for="urg">Joining needed</label>
+          <select id="urg"><option>Within 30 days</option><option>30–60 days</option><option>60–90 days</option><option>Flexible</option></select></div>
+      </div>
+      <div><label for="emp">Are you hiring for your organisation?</label>
+        <select id="emp" required><option value="">Select</option><option value="yes">Yes</option><option value="no">No, I am a job seeker</option></select></div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn wa" type="submit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Send on WhatsApp</button>
+      <p class="note">Prefer email? <a href="#" id="mail">Send this by email instead</a>. We use your details only to respond to this enquiry.</p>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <details><summary>How does the 48-hour shortlist work?</summary><p>The 48 hours start once we have a complete mandate: role details, budget and location. We then share 3–5 screened profiles.</p></details>
+    <details><summary>When do we pay?</summary><p>We invoice on the day the candidate joins. No advance is required.</p></details>
+    <details><summary>What if the hire does not work out?</summary><p>We replace the profile free of charge within 90 days of joining, as set out in your engagement agreement.</p></details>
+    <details><summary>Do candidates pay anything?</summary><p>No. Candidates are never charged at any stage.</p></details>
+    <details><summary>Which roles do you handle?</summary><p>Mid-senior to CXO roles across IT, GCC, BFSI, engineering, manufacturing, auto OEM, EdTech and real estate.</p></details>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap"><p>Have a role open today? Talk to us now.</p><div class="sbtn"><a class="btn" href="#enquire">Request a consultation</a><a class="btn wa " href="https://wa.me/917667618449?text=Hi%20FutureNorms%2C%20I%20want%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a class="btn call " href="tel:+917667618449"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>Call 76676 18449</a></div></div></div>
+
+<footer>
+  <div class="wrap">
+    FutureNorms, Chennai. <a href="tel:+917667618449">+91 76676 18449</a> · <a href="mailto:kiruthika@futurenorms.in">kiruthika@futurenorms.in</a>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn wa" href="https://wa.me/917667618449?text=Hi%20FutureNorms%2C%20I%20want%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a class="btn call" href="tel:+917667618449"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>Call now</a></div>
+<a class="fab" href="https://wa.me/917667618449?text=Hi%20FutureNorms%2C%20I%20want%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<script>
+(function(){
+  var f=document.getElementById('f'),err=document.getElementById('err');
+  function v(id){return document.getElementById(id).value.trim();}
+  function build(){
+    return "Hiring enquiry via FutureNorms website\n"+
+      "Company: "+v('company')+"\nName: "+v('name')+"\nEmail: "+v('email')+"\nPhone: "+v('phone')+
+      "\nRole: "+v('role')+"\nLocation: "+v('loc')+"\nHires: "+v('count')+"\nJoining: "+v('urg');
+  }
+  function check(){
+    if(v('emp')==='no'){err.textContent='This form is for employers only. We hire against client mandates.';return false;}
+    var need=['company','name','email','phone','role','emp'];
+    for(var i=0;i<need.length;i++){if(!v(need[i])){err.textContent='Please fill in all fields except location.';return false;}}
+    if(v('email').indexOf('@')<1){err.textContent='Enter a valid work email.';return false;}
+    err.textContent='';return true;
+  }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!check())return;
+    window.open('https://wa.me/917667618449?text='+encodeURIComponent(build()),'_blank','noopener');
+  });
+  document.getElementById('mail').addEventListener('click',function(e){
+    e.preventDefault();
+    if(!check())return;
+    window.location.href='mailto:kiruthika@futurenorms.in?subject='+encodeURIComponent('Hiring enquiry: '+v('role'))+'&body='+encodeURIComponent(build());
+  });
+})();
+</script>
+</body>
+</html>
